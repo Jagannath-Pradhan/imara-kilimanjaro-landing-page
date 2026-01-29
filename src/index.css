@@ -68,3 +68,17 @@ button:focus-visible {
 } */
 
 @import "tailwindcss";
+@import "./fonts.css";
+
+h2 {
+  font-family: "AcuminPro";
+}
+
+h3{
+  font-family: "fonnts.com-AcuminPro-Bold";
+}
+
+ul,p,button,span{
+  font-family: "Soleil";
+  
+}

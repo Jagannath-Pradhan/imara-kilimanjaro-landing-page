@@ -33,7 +33,8 @@ const HeroSection = () => {
                         JUST GOT SIMPLER
                     </h2>
 
-                    <button className="inline-flex items-center justify-center rounded-xl bg-orange-500 px-8 py-3 hover:bg-orange-600 transition cursor-pointer lg:text-xl">
+                    {/* <button className="inline-flex items-center justify-center rounded-xl bg-[#d87028] px-8 py-3 hover:bg-[#ef6d0f] transition cursor-pointer lg:text-xl"> */}
+                    <button className="inline-flex items-center justify-center bg-[#d87028] px-[20px] py-[10px] rounded hover:bg-[#ef6d0f] transition cursor-pointer lg:text-xl">
                         ▼
                     </button>
                 </div>
